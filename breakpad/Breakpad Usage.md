@@ -1,5 +1,3 @@
-# Breakpad Usage
-
 ## Step 1 Fetch
 ```
 git clone https://github.com/google/breakpad.git
